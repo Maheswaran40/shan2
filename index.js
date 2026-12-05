@@ -4,7 +4,7 @@
 // alert("battery low")
 // confirm("")
 
-
+// shan
 // var , let , const 
 // Functional scope , Block scope 
 
